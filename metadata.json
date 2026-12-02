@@ -1,0 +1,6 @@
+{
+  "name": "KF Lawyers Australia",
+  "description": "Criminal Defence and Family Law Specialists in Sydney, Parramatta, Wollongong, Penrith, and Newcastle. Founded by Principal Lawyer Katrina Favre.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
